@@ -1,0 +1,32 @@
+The Bigtreetech SKR Mini E3 Mini V1.2 board
+This board was designed as a direct replacement part for the Creality Ender 3 series of 3D Printers. It's size and layout match the Creality 1.1.4 and Creality 1.1.5 boards plus add extra connectors for TFT, NEOPixel, Filament runout sensor, BLTouch (servo connector), and extra fans
+
+Specifications:
+Size:
+100mm * 70.25mm
+
+ARM Cortex-M3 CPU @ 75Mhz 256Kb documented available Flash (512 undocumented), 48K RAM.
+
+Voltage:
+12v or 24V operation depending on PSU, Hotend and Heated Bed unit used.
+
+Drivers:
+Integrated TMC2209 drivers UART mode
+
+Motor drive interfaces:
+X Axis, Y Axis, Z Axis, Extruder 0 (single extruder board)
+
+Temperature Sensor interface:
+TH0, THB, 2 channel 100K NTC (thermal resistance)
+
+Displays supported:
+2.8"TFT, 3.5"TFT, Ender 3 original (CR10 display) LCD 12864 display
+
+PC Communication interface:
+Mini USB type B @ 115200baud
+
+File format:
+G-code
+
+Recommended software:
+CURA, Simplify3D, Pronterface, Repetier-host, Makerware.
