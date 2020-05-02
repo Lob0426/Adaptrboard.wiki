@@ -6,7 +6,7 @@ The Connectors on Printrbots are Molex(white) and Dupont(Black). To switch over 
 
 Another method is to manually replace the Molex and Dupont connectors with JST-XH connectors by cutting, stripping and crimping wires. 27 to 29 (1 fan, the hotend and the heated bed go into screw block and just need cutting and stripping) wires depending on whether you have a heated bed or not. Plus more if you have LEDS, NEOPixel, extra switches.
 
-Am additional method would be to buy JST-XH 2.54mm Male wired cable connectors. Then cut, strip and solder and cover with shrink tube.
+An additional method would be to buy JST-XH 2.54mm Male wired cable connectors. Then cut, strip and solder and cover with shrink tube.
 
-Of all these methods the cheapest is to crimp your own the easiest is to buy the Adaptrboards and the most expensive is to solder them up. The Adaptrboards also have the advantage in they address the induction probe without having to wire in additional components. But if you are in a hurry and want to upgrade now, these are your options.
+Of all these methods the cheapest is to crimp your own, the easiest is to buy the Adaptrboards and the most expensive is to solder them up. The Adaptrboards also have the advantage in they address the induction probe without having to wire in additional components. But if you are in a hurry and want to upgrade now, these are your options.
 
