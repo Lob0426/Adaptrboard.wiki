@@ -28,5 +28,7 @@ Mini USB type B @ 115200baud
 File format:
 G-code
 
+The Majority of the Connectors are JST-XH 2.54mm. The TFT is Dupont connectors and most the rest are screw down block connectors.
+
 Recommended software:
 CURA, Simplify3D, Pronterface, Repetier-host, Makerware.
