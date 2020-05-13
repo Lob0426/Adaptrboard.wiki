@@ -32,3 +32,5 @@ The Majority of the Connectors are JST-XH 2.54mm. The TFT is Dupont connectors a
 
 Recommended software:
 CURA, Simplify3D, Pronterface, Repetier-host, Makerware.
+
+Note: This is a Single Z, single extruder, single hotend, heated bed board. A newer version SKR Mini E3 V2.0 board It has connectors for 2 Z axis steppers and electronics fixes and additions. It also has only has 1 extruder and 1 hotend connectors. It was announced early May 2020.
