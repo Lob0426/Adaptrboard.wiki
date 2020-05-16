@@ -22,6 +22,8 @@ Support File Format: G-code
 
 Support Machine Type: XYZ, Delta, Kossel, Ultimaker, Corexy
 
+Recommended software: CURA, Simplify3D, Pronterface, Repetier-host, Makerware.
+
 Use for: 3D Printer
 
 Micro SD card port and Mini USB B port
