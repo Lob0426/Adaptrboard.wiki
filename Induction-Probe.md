@@ -29,7 +29,7 @@ Transistor:
 Truthfully I have found nothing about how to use a transistor to run the inductive probe. But this is what Philip Mally uses in his Adaptrboards. I am sure I could figure this out screwing around on a breadboard. Basically when the sensor is triggered the transistor will act as a switch does, sending voltage to ground.
 
 Voltage regulator:
-Not a lot on this either, but have seen it mentioned here and there plus seen the sensors being sold with a regulator in Amazon. I found this one article that has a diagram of wiring up the regulator in a rep rap wiki article.
+Not a lot on this either, but have seen it mentioned here and there plus have seen the sensors being sold with a regulator in Amazon. I found this one article that has a diagram of wiring up the regulator in a rep rap wiki article.
 [Z probe Rep Rap](https://reprap.org/wiki/Z_probe)
 
 
