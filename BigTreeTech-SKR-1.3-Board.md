@@ -1,3 +1,5 @@
+This is the board is used to upgrade the Printrbot Plus 3D printer. It supports the TFT 3.5", 2.8", LCD2004 and LCD12864 Displays. It supports the BLTouch Auto leveling probe. It supports resume after power out and thermal runaway protection. It has replaceable Stepper Drivers, you need to purchase these separately.
+
 Product Name: BIGTREETECH SKR V1.3
 
 Material: 4-layer PCB
