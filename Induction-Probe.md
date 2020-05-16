@@ -6,11 +6,11 @@ NOTE:
 The easiest method will be an Adaptrboard by Philip Mally. Designed to be plug and play and should work on a number of different boards. This board uses a transistor according to Philip Mally.
 
 These are the methods I have seen listed;
-Use an optocoupler
-Use a voltage divider
-Use a diode
-Use a transistor
-Use a voltage regulator
+Use an optocoupler;
+Use a voltage divider;
+Use a diode;
+Use a transistor;
+Use a voltage regulator;
 
 Optocoupler:
 This is the method I chose on my upgrade. It was well documented and the parts were easily available. It is not the cheapest method due to the cost of the optocouplers but they respond very quickly and are reliable. They also can be done without soldering. I recommend you not use one of the relay boards as they may not repond quickly enough to reliably set your Z Height.
