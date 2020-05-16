@@ -4,7 +4,7 @@ My 3D printing adventures started with a Printrbot Simple Metal with Heated Bed.
 
 So why upgrade this printer? It's still working! There have been a number of advancements in 3D printers that can, and will, benefit These older machines. The first is a move to 32bit Control Boards. Some better Hotends have been built. Advancements in Stepper Drivers are there. Advancements in Leadscrews are out there. 
 
-Motherboards:
+## Motherboards:
 32bit Boards have faster and more advanced CPU (Central Processing Units) that can calculate movements faster and with more detail. Where the benefit is mostly seen is in Acceleration/Deceleration and Jerk control. These boards get the steppers up to speed faster and smoother than the older boards can. A detail that is even more important is having more FLASH storage for advancements in Firmware. The old 128Kb is way to tight to be able to activate all the new features in Marlin. It can be done, but there are tradeoffs to keep within the size limits. 256Kb is much better and some have 512Kb. Add to this higher processor speeds, More RAM and other benefits and it is just better to go to an upgrade board.
 
 "The advantages of a 32 bit controller can be summed up as follows:
@@ -20,16 +20,16 @@ Reduced noise – the stepper interrupt on 8 bit processors can bottleneck the p
 
 Avoiding firmware problems – Many software-based hacks have been created to compensate for the lack of hardware floating point in 8 bit processors. Firmware updates can completely bog down an 8 bit processor if they have not been tested under a variety of conditions."
 
-Stepper Drivers:
+## Stepper Drivers:
 Stepper Drivers for the steppers have advanced as well. They are quieter. More reliable and incorporate features not found in earlier driver. Features such as Sensorless homing. This means you can home a machine without having switches (less wiring). They also have "Stall Guard", they can sense when they have become stalled and will shutdown to protect themselves and the printer. They also run with less energy than older steppers. I noticed my steppers run much cooler with the newer drivers too. Oh, Did I mention they are Quieter! These are listed separately because many upgrade boards have replaceable Steppers. This allows you to choose which Stepper Drivers you wish to use.
 
-Hotends: 
+## Hotends: 
 There have been advances in Hotends since these machines were last produced. That said, there is nothing wrong with the UBIS 13S. It is up to modern standards and performs very well. Probably it's main issue is availability and cost. Though ubishotends.com is selling these hotends direct now, they are often out of stock. Parts are available but not listed on the site. But if you have a working 13's I would stay with it. A popular alternative is the E3D V6. There is a printable adapter that allows it to install into the Printrbot V1 and V2 extruders. It does require a firmware change to set the proper PID's for it to operate at it's best. And I have seen others used as well. I designed, but have not tested as yet, an adapter to use a CR10 12V Hotend on a Printrbot. Much the same deal as installing an E3D V6. Most of the advancements are in reliability, less clogs. Also less drooling and faster heating, more even temperature during printing. Costs have also come down somewhat.
 
-Extruders:
+## Extruders:
 I have seen some extruders fitted to the printrbots, The Bondtech's seem to be popular and I am sure there have been others. But the stock extruder works real well. The V2 handles flexibles well. But it can limit you to which Hotends you can use. Many can be adapted to the stock extruder just like the E3DV6 by creating and adapter. Then you have in many cases to roll your own firmware to make it operate. Hopefully the V2 extruder or a newer one will be available as parts.
 
-Z Screw:
+## Z Screw:
 Many of the Printrbots came with an ACME Screw 1/4" X 16. There are better options out there that allow better resolutions, accurate operation and better quality. Many switch to T8mm X 2mm or T8mm X 4mm. These are popular right now and were upgrades available from Printrbot near the end. BUT, Many printed very well with the stock leadscrew. My Simple Metal did not have any issues from the leadscrew. Now my Play has not been so lucky. Part of this is that my Play was a Makers Kit Edition, that was then a Play Upgrade Kit. That leadscrew just never seemed to run straight. 
 
 Printrbot printers were an investment in a high quality lower cost 3D Printers. And that investment can be extended by performing upgrades. Add an advanced Motherboard as a starting point. This will quiet down your printer, give it a firmware update path into the future and give new safety features such as thermal runaway protection. Really the most bang for the buck. While you are at refurbish, clean and inspect it. Then look at the next most important thing, the Hotend. Bring it up to at least a UBIS 13's, which is next to a plug and play install. Once you have those important upgrades then decide what is needed next, if anything.
