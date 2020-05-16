@@ -1,12 +1,16 @@
 I am not really an electronics guy, but I will put down here what I have been able to find about adapting the Printrbot inductive probe to a new Controller board (Motherboard) The main Adaptrboard Wiki does not seem to be getting updated so I am trying to fill that need here.
 
-There are a number of ways to adapt the Induction Probe to operate on a new board. First we need to understand why you cannot just plug it in and hope it will work. The Induction Probe operates at a wide range of voltages. The one in the Printrbot is 6V to 36V range. But the Z switch you would normally connect it to is 5V at best and could be 3.3V. When tested these probes will not normally operate at all, or reliably at 5V. If you power them at 6V, 9V, 12V, 18V, 24V or 36V the sensor output is at that same voltage. Connecting directly to the board at these voltages WILL damage your board. Conversely the probes are more accurate at the higher voltages. Voltage does NOT increase their detection distance. So we have to get higher voltage to the probe but not let that voltage be seen by the board.
+There are a number of ways to adapt the Induction Probe to operate on a new board. First we need to understand why you cannot just plug it in and hope it will work. The Induction Probe operates at a wide range of voltages. The one in the Printrbot is 6V to 36V range. But the Z switch you would normally connect it to is 5V at best and could be 3.3V. (YOU NEED TO CHECK THE SWITCH VOLTAGE SPECS FOR YOUR PARTICULAR BOARD!!!) When tested these probes will not normally operate at all, or reliably at 5V. (There are a number of times it has been commented that they will work at 5V, but I remain confident this will lead to trouble sooner or later.) If you power them at 6V, 9V, 12V, 18V, 24V or 36V the sensor output is at that same voltage. Connecting directly to the board at these voltages WILL damage your board. Conversely the probes are more accurate at the higher voltages. Voltage does NOT increase their detection distance. So we have to get higher voltage to the probe but not let that voltage be seen by the board.
+
+NOTE:
+The easiest method will be an Adaptrboard by Philip Mally. Designed to be plug and play and should work on a number of different boards. This board uses a transistor according to Philip Mally.
 
 These are the methods I have seen listed;
 Use an optocoupler
 Use a voltage divider
 Use a diode
 Use a transistor
+Use a voltage regulator
 
 Optocoupler:
 This is the method I chose on my upgrade. It was well documented and the parts were easily available. It is not the cheapest method due to the cost of the optocouplers but they respond very quickly and are reliable. They also can be done without soldering. I recommend you not use one of the relay boards as they may not repond quickly enough to reliably set your Z Height.
@@ -14,4 +18,19 @@ This is the method I chose on my upgrade. It was well documented and the parts w
 [wiring an optocoupler](https://www.bing.com/images/search?view=detailV2&ccid=gEHHXGn3&id=7151CC8CE56F1D8100D0CAD619C949D21A1C15BB&thid=OIP.gEHHXGn3GeOlcnMbPIAr9gHaFk&mediaurl=https%3a%2f%2fcdn.thingiverse.com%2frenders%2f09%2fc5%2f31%2f37%2fea%2f7691a57212ee1b5232e3d121ff8b5293_preview_featured.jpg&exph=472&expw=628&q=induction+probe+with+an+optocoupler&simid=608033043745408632&selectedIndex=0&ajaxhist=0)
 
 Voltage Divider:
+The only thing I noticed wrong in this video is that he stated that higher voltages increase the detection distance, it doesn't. Plus he shows a Normally closed rather than the Normally Open. These differences are handled in the firmware settings. "Normally Open" is what is set in Philip Mally's firmware already, as that is what the induction probe is in a stock printrbot. So you just need to get the voltage down to a safe level.
+[Induction sensor, voltage divider.](https://www.youtube.com/watch?time_continue=29&v=ofhx5zgnMRU&feature=emb_logo)
 
+Diode:
+Again I did not choose this method as I could not find enough sources to give me confidence in protecting my board. Lots of mentions of using a diode very little information on how.
+[Induction probe with a diode.](https://www.thingiverse.com/thing:2898859)
+
+Transistor:
+Truthfully I have found nothing about how to use a transistor to run the inductive probe. But this is what Philip Mally uses in his Adaptrboards. I am sure I could figure this out screwing around on a breadboard. Basically when the sensor is triggered the transistor will act as a switch does, sending voltage to ground.
+
+Voltage regulator:
+Not a lot on this either, but have seen it mentioned here and there plus seen the sensors being sold with a regulator in Amazon. I found this one article that has a diagram of wiring up the regulator in a rep rap wiki article.
+[Z probe Rep Rap](https://reprap.org/wiki/Z_probe)
+
+
+[inductive probe video](https://www.youtube.com/watch?time_continue=712&v=wih4fNkKUCc&feature=emb_logo)
