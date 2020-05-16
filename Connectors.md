@@ -2,7 +2,7 @@
 Connector type; JST-XH 2.54mm : 
 Example: [JST-XH connector set on Amazon](https://www.amazon.com/Pieces-2-54mm-JST-XHR-Connector-Female/dp/B0731NHS9R/ref=sr_1_1?dchild=1&keywords=jst-xh+2.54&qid=1588446522&sr=8-1)
 
-The Connectors on Printrbots are Molex(white) and Dupont(Black). To switch over to the SKR boards these have to be replaced or adapted to JST-XH connectors.
+The Connectors on Printrbots are Molex(white) and Dupont(Black). To switch over to the SKR boards these have to be replaced or adapted to JST-XH connectors. There are several methods to accomplish this.
 
 1. The Adaptrboard set adapts the Printrbot connectors to the SKR. They are a set of boards with incoming and outgoing terminals. The outgoing side plugs in from the Printrbot appropriate components plugs (X axis, Y axis, Z axis, Hotend etc.). The incoming side is to the SKR board you chose. The incoming side has short extensions (100mm about 4") between the SKR board and the Adaptrboards.
 
