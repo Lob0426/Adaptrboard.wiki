@@ -4,7 +4,7 @@ Product Name: BIGTREETECH SKR V1.3
 
 Material: 4-layer PCB
 
-Microprocessor: ARM cortex-M3 CPU
+Microprocessor: ARM Cortex-M3 CPU: 100MHz clock, 512 kB flash, 64kB RAM
 
 Input Voltage: DC12V-DC24V, 5A-15A
 
@@ -30,8 +30,20 @@ Use for: 3D Printer
 
 Micro SD card port and Mini USB B port
 
-Connectors are JST-XH 2.54mm, Screw Block connectors for Power in, Extruder 0, Extruder 1, Heated Bed. Has 5 Stepper Drivers, 2 for Extruders. DuPont pins for TFT connector and servo connector for BLTouch.
+Connectors are JST-XH 2.54mm, Screw Block connectors for Power in, Extruder 0, Extruder 1, Heated Bed. Has 5 Stepper Drivers "Step Stick" slots, 2 for Extruders. DuPont pins for TFT connector and servo connector for BLTouch.
 
+More:
+32bit LPC1768 ARM Cortex-M3 CPU: 100MHz clock, 512 kB flash, 64kB RAM
+5 Pololu Stepstick slots. Each stepstick slot also has a 4pin EN,STEP,DIR,GND header for external stepstick compatability. The socket rows are color coded to avoid accidentally plugging the stepstick in backwards.
+Jumper configurable SPI and UART interface for Trinaic stepper drivers (so you don't need to have a mess of jumper cables on top of your drivers)
+Replaceable automotive fuses (one for the heatbed, one for everything else)
+4 PWM MOSFET outputs: 1 heatbed, 2 extruder heaters, 1 fan by default
+"Always on fan header" (a VCC + GND header with a fan connector)
+Onboard SD card slot
+4 thermistor inputs
+6 endstop inputs
+LCD plus TFT touchscreen connectors
+5V power can be switched between USB supplied and internal 5V regulator with a jumper (printing only works with internal regulator power)
 
 Place of Origin: Guangdong, China (Mainland)
 Certificate: CE
