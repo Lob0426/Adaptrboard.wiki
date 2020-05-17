@@ -45,6 +45,9 @@ Onboard SD card slot
 LCD plus TFT touchscreen connectors
 5V power can be switched between USB supplied and internal 5V regulator with a jumper (printing only works with internal regulator power)
 
+Firmware:
+The SKR 1.3 can run Marlin 2.0 and Smoothieware out of the box. It should also be possible to run Klipper or an experimental RepRapFirmware port
+
 Place of Origin: Guangdong, China (Mainland)
 Certificate: CE
 Pin Process: ENIG (Electroless Nickel/Immersion Gold)
