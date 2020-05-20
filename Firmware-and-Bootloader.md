@@ -8,4 +8,10 @@ If you have some non-standard hardware you may need to "Roll your own" firmware 
 
 [3D MakeIt](https://www.youtube.com/watch?time_continue=1&v=KZZXaDGCWpo&feature=emb_logo)
 
+I have been using VSCode with PlatformIO installed.  This takes care of most all of the dependencies needed to build your firmware. You do have open each part in order or it will give you a headache. Watch the video and do it along with it. Once you get it working right you can make changes as you need, then build. It will open ready as long as you do not close any of the folders. 
+
+If your not too familiar with firmware you can start by compare and change. Compare Philip Mally's Config.h and Config.adv.h and make those changes. Most of the time you cannot just paste the configs as there are constant changes to the Marlin repository. Once you have done that then make the specific changes that your machine needs. You will need to download the Marlin repo.
+
+Another way I have cheated is download the BigTreeTech repository, then change it's configs, by comparing them to Philip's and making the necessary changes. Now you have the right board and display settings already. Then you just need to change PID'S for the hotend and bed, stepper directions, probe and other Printrbot specific settings.
+
 to be continued.
