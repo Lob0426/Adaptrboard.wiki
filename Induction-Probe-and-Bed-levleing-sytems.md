@@ -34,6 +34,7 @@ Not a lot on this either, but have seen it mentioned here and there plus have se
 
 ## BLTouch:
 The BlTouch is a servo driven probe. The servo lowers the probe into the detect position. Then the z lowers until this pin is tripped. The BLTouch is not as accurate as an induction probe. That said, IT is accurate enough. The BLTouch is tolerant of 3.3V logic and 5V logic So it can work on many boards.
+[BLTouch V3.1 specs](https://www.bing.com/search?q=BLTouch+3.3V%3F&form=EDGNB3&refig=5753af11441c487dbf3a6f95bc1b7402&mkt=en-us&msnews=1&sp=-1&pq=bltouch+3.3v%3F&sc=0-13&qs=n&sk=&cvid=5753af11441c487dbf3a6f95bc1b7402)
 
 
 [inductive probe video](https://www.youtube.com/watch?time_continue=712&v=wih4fNkKUCc&feature=emb_logo)
