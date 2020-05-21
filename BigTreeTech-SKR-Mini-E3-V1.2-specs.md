@@ -10,6 +10,8 @@ ARM Cortex-M3 CPU @ 75Mhz 256Kb documented available Flash (512 undocumented), 4
 Voltage:
 12v or 24V operation depending on PSU, Hotend and Heated Bed unit used.
 
+Logic: 5V
+
 Drivers:
 Integrated TMC2209 drivers UART mode
 
