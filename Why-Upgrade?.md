@@ -14,7 +14,7 @@ Resolution – slicers will compensate for slow and complex calculations by redu
 
 Acceleration – appropriate centripetal/radial acceleration cannot be appropriately calculated, introducing a multitude of issues on curves and small segments, including a “lowest common denominator” default speed of 40mm/s or less on complex perimeters.
 
-Print Quality – better motion planning on a higher-speed processor can product better quality prints, faster.
+Print Quality – better motion planning on a higher-speed processor can produce better quality prints, faster.
 
 Reduced noise – the stepper interrupt on 8 bit processors can bottleneck the processor, so firmware will often compensate with step doubling, which causes louder and rougher motor motion.
 
